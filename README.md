@@ -86,7 +86,7 @@ Ruxsat so'rasa: **Advanced → Go to project (unsafe) → Allow**.
   - Deadline ≤ 3 kun — qizil
   - Muddati o'tgan — to'q qizil
   - Bajarilgan — yashil
-- ❄️ **Freeze** — sarlavhalar doim ko'rinadi
+- ❄️ **Freeze** — sarlavhalar doim ko'rinadi 
 - 📊 **Progress bar** — tejamkorlik maqsadi uchun (▓▓▓░░)
 
 ## 🛠️ Xatosizlik kafolati
@@ -98,6 +98,7 @@ Bu versiyada barcha ma'lum muammolar bartaraf etilgan:
 - ✅ Sana formulalari `DATE()` bilan (lokal-mustaqil)
 - ✅ Formulalar vergul (`,`) bilan (Apps Script talabi)
 - ✅ Node.js sintaksis tekshiruvidan o'tgan
+- Hammasida interaktivlilik bor 
 
 ## 📱 Mobil
 Google Sheets ilovasi orqali telefondan ham foydalaning:
