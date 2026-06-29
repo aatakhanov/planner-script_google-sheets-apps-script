@@ -1,6 +1,6 @@
 /**
  * ============================================================
- * 🎓 UNIVERSITET TALABASI UCHUN FULL PLANNER 2026
+ * 🎓 UNIVERSITET TALABASI UCHUN TO'LIQ REJALASHTIRGICH 2026
  * ============================================================
  * TO'LIQ TUZATILGAN VERSIYA
  * - Freeze + Merge ziddiyati tuzatildi (sarlavha merge qilinmaydi)
